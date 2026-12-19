@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dry Taps, Full Tankers: Lampati Galli, Kathmandu</title>
+  <meta name="description" content="A survey of 15 houses in Lampati Galli, Indrani Tole, Ward 13 that get no tap water and depend on tankers.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#browse">Skip to the survey results</a>
+
+  <header class="site-header">
+    <h1>Dry taps, full tankers</h1>
+    <p class="tagline">What 15 houses in Lampati Galli, Ward 13 pay for water the pipe never delivers.</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">The problem</a></li>
+        <li><a href="#browse">Survey results</a></li>
+        <li><a href="#report">Report a house</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="panel">
+      <h2>The problem</h2>
+      <p><mark class="todo">[YOU: 2 to 3 sentences in your own words. What is happening in Lampati Galli, who it affects, and why it matters.]</mark></p>
+      <p><strong>SDG 6, Clean water and sanitation,</strong> aims for safe water for everyone by 2030. A house with no tap supply is outside that promise until a pipe actually delivers.</p>
+      <p><mark class="todo">[YOU: one real figure with its source and year, for example a number about Kathmandu's water supply.]</mark></p>
+      <p class="note">These numbers are reports from landlords, collected by Shreyandra Singh in December 2026. Tanker prices are calculated at Rs 350 per 1,000 litres.</p>
+    </section>
+
+    <section id="browse" class="panel">
+      <h2>Survey results</h2>
+
+      <div class="controls">
+        <div class="field">
+          <label for="search">Search</label>
+          <input type="search" id="search" placeholder="House 4, 12000, 12-13 Dec">
+        </div>
+        <div class="field">
+          <label for="sizeFilter">Tanker size</label>
+          <select id="sizeFilter"><option value="all">All sizes</option></select>
+        </div>
+        <div class="field">
+          <label for="sortOrder">Sort by price</label>
+          <select id="sortOrder">
+            <option value="low">Cheapest first</option>
+            <option value="high">Most expensive first</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="summary" class="summary" aria-live="polite"></div>
+      <p id="message" class="message" role="status" hidden></p>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="report" class="panel">
+      <h2>Report a house</h2>
+      <p>Add a house you have asked yourself. It is saved in this browser only.</p>
+      <form id="reportForm" novalidate>
+        <div class="field">
+          <label for="name">House name or label</label>
+          <input type="text" id="name" name="name" required autocomplete="off">
+          <span class="error" id="err-name"></span>
+        </div>
+        <div class="field">
+          <label for="litres">Tanker size (litres)</label>
+          <input type="number" id="litres" name="litres" min="1000" max="20000" step="500" required>
+          <span class="error" id="err-litres"></span>
+        </div>
+        <div class="field">
+          <label for="price">Price per tanker (Rs)</label>
+          <input type="number" id="price" name="price" min="1" required>
+          <span class="error" id="err-price"></span>
+        </div>
+        <div class="field">
+          <label for="days">Tap water days per week</label>
+          <input type="number" id="days" name="days" min="0" max="7" required>
+          <span class="error" id="err-days"></span>
+        </div>
+        <div class="field">
+          <label for="hours">Tap water hours per day</label>
+          <input type="number" id="hours" name="hours" min="0" max="24" required>
+          <span class="error" id="err-hours"></span>
+        </div>
+        <div class="field">
+          <label for="enough">Is the water enough?</label>
+          <select id="enough" name="enough" required>
+            <option value="">Choose one</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+          <span class="error" id="err-enough"></span>
+        </div>
+        <button type="submit" class="primary">Add this house</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Technology (BIT60124), Assignment 1. Shreyandra Singh, LC0003003389. Data collected in person, Lampati Galli, Indrani Tole, Ward 13.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
