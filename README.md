@@ -5,8 +5,13 @@
 ## SDG and problem
 **SDG 6, Clean water and sanitation.** Lampati Galli, Indrani Tole, Ward 13 (Kathmandu) was promised Melamchi tap water, but the taps are still dry. In my survey of 15 houses, every landlord reported 0 days and 0 hours of tap water, not enough water, and dependence on private water tankers.
 
+## Purpose
+This site turns a household problem into evidence. It shows, with real survey data, that the 15 houses I asked in Lampati Galli, Indrani Tole, Ward 13 get no tap water and depend on tankers, and it lets visitors search, filter and sort the results to understand the cost.
+
 ## Who it helps
-FILL IN: for example residents comparing tanker costs, and anyone who wants to see the real situation in Ward 13.
+- **Residents of Lampati Galli** can see what other households pay for tanker water, compare tanker sizes and prices, and see that their problem is shared.
+- **Neighbours and community members** can add their own house with the report form, so the record can grow beyond my 15 houses.
+- **Anyone who wants evidence**, such as a teacher or ward representative, can see real survey data on a local water problem in one place.
 
 ## Data
 - 15 houses surveyed in person by me, 10 to 17 December 2026 (see `sources.md`).
